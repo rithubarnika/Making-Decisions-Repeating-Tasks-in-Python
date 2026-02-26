@@ -1,0 +1,1 @@
+This project does not require any external libraries or dependencies because it is implemented using built-in Python features such as input(), print(), loops, conditional statements, and functions. Therefore, the only requirement is Python 3.x installed on the system, making the project lightweight and easy to execute.
